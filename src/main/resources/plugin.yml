@@ -1,0 +1,11 @@
+name: Ogloszenia
+version: 1.0.0
+main: pl.ogloszenia.Ogloszenia
+api-version: '1.21'
+commands:
+  ogloszenie:
+    description: Ogłoszenie dla wszystkich graczy
+    usage: /ogloszenie <treść> <kolor> <czas>
+permissions:
+  ogloszenia.admin:
+    default: op
